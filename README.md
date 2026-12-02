@@ -1,6 +1,8 @@
 # Mile 17: The Benton Cut
 
-Run one truck stop on the Benton Cut. Open the west parking yard, pay the land loan, and decide which services to add as drivers come through.
+Mile 17 is an audio game about running a truck stop and trying to make a living from it. You start with one property and a loan to pay off. Early on, the next payment limits what you can spend. As business picks up, you decide how fast you can afford to grow.
+
+You play as the owner on the property, hearing the stop change as the day goes on. If business takes a turn, keeping the doors open while you work your way back is part of the game.
 
 [Download the latest Windows release](https://github.com/LordRaven86/mile17-downloads/releases/latest)
 
